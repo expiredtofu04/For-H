@@ -1,0 +1,811 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>A Little Something For You ♡</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=DM+Mono:wght@400;500&family=Great+Vibes&display=swap"
+    rel="stylesheet"
+  >
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- =====================================================
+       MAIN SCENE
+  ====================================================== -->
+
+  <main class="scene" id="scene">
+
+    <!-- Background atmosphere -->
+
+    <div class="ambient ambient-one"></div>
+    <div class="ambient ambient-two"></div>
+    <div class="ambient ambient-three"></div>
+
+    <div class="vignette"></div>
+    <div class="grain"></div>
+
+
+    <!-- =================================================
+         INTRO / ENVELOPE
+    ================================================== -->
+
+    <section class="intro" id="intro">
+
+      <p class="eyebrow">
+        something made just for you
+      </p>
+
+
+      <div class="envelope-wrap">
+
+        <div class="envelope" id="envelope">
+
+          <div class="envelope-back"></div>
+
+          <div class="letter-preview">
+            ♡
+          </div>
+
+          <div class="envelope-front"></div>
+
+          <button
+            class="seal"
+            id="seal"
+            type="button"
+            aria-label="Open your birthday letter"
+          >
+            <span>H</span>
+            <small>♡</small>
+          </button>
+
+        </div>
+
+      </div>
+
+
+      <!-- Loading / opening text -->
+
+      <div class="loading-copy">
+
+        <h1 id="loadingText">
+          Your birthday is loading...
+        </h1>
+
+        <div class="progress">
+          <div
+            class="progress-bar"
+            id="progressBar"
+          ></div>
+        </div>
+
+        <p id="statusText">
+          loading your birthday ♡
+        </p>
+
+        <button
+          class="continue-btn"
+          id="continueBtn"
+          type="button"
+        >
+          Open Me
+          <span class="arrow">→</span>
+        </button>
+
+      </div>
+
+    </section>
+
+
+
+    <!-- =================================================
+         FIRST LETTER / TRANSITION SCREEN
+    ================================================== -->
+
+    <section
+      class="letter-screen"
+      id="letterScreen"
+      aria-hidden="true"
+    >
+
+      <div class="paper">
+
+        <div class="paper-kicker">
+          a little note
+        </div>
+
+        <h2>
+          Hey, you.
+        </h2>
+
+        <p>
+          I made something for you.
+          Take your time with it.
+          Use headphones.
+        </p>
+
+        <button
+          class="enter-btn"
+          id="enterBtn"
+          type="button"
+        >
+          Press Here ❤️
+        </button>
+
+      </div>
+
+    </section>
+
+
+
+    <!-- =================================================
+         BIRTHDAY LETTER
+    ================================================== -->
+
+    <section
+      class="birthday-letter-screen"
+      id="birthdayLetterScreen"
+      aria-hidden="true"
+    >
+
+      <div class="paper-shadow"></div>
+
+
+      <div class="birthday-paper">
+
+        <!-- Decorative corners -->
+
+        <div class="paper-corner-decoration top-left">
+          ✦
+        </div>
+
+        <div class="paper-corner-decoration top-right">
+          ♡
+        </div>
+
+
+        <div class="paper-small-note">
+          for you, always
+        </div>
+
+
+        <!-- Feather -->
+
+        <div
+          class="writing-feather"
+          id="writingFeather"
+          aria-hidden="true"
+        >
+
+          <svg
+            viewBox="0 0 80 120"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+
+            <path
+              class="feather-body"
+              d="M58 8
+                 C35 11 16 27 11 48
+                 C7 65 16 78 29 82
+                 C40 85 50 77 57 66
+                 C65 53 67 32 58 8Z"
+            />
+
+            <path
+              class="feather-shaft"
+              d="M16 108
+                 C27 83 39 57 58 8"
+            />
+
+            <path
+              class="feather-line"
+              d="M22 75 C20 58 25 43 35 30"
+            />
+
+            <path
+              class="feather-line"
+              d="M29 78 C31 59 39 43 49 27"
+            />
+
+            <path
+              class="feather-line"
+              d="M38 67 C42 50 50 36 56 23"
+            />
+
+            <path
+              class="feather-line"
+              d="M17 64 C18 51 23 40 31 32"
+            />
+
+          </svg>
+
+        </div>
+
+
+        <!-- Birthday letter writing area -->
+
+        <div
+          class="writing-area"
+          id="writingArea"
+        >
+
+          <div
+            class="writing-line"
+            data-text="Happy birthday, my love."
+          ></div>
+
+          <div
+            class="writing-line"
+            data-text="I wish today feels as special"
+          ></div>
+
+          <div
+            class="writing-line"
+            data-text="as you are to me."
+          ></div>
+
+          <div class="writing-space"></div>
+
+          <div
+            class="writing-line"
+            data-text="I made something for you"
+          ></div>
+
+          <div
+            class="writing-line"
+            data-text="One very simple clue..."
+          ></div>
+
+          <div
+            class="writing-line"
+            data-text="Come back, stay with me till the end"
+          ></div>
+
+          <div
+            class="writing-line"
+            data-text="when you get your first. ♡"
+          ></div>
+
+        </div>
+
+
+        <!-- Handwritten decorations -->
+
+        <div
+          class="handwritten-decoration"
+          aria-hidden="true"
+        >
+          <span>with love🤎</span>
+        </div>
+
+
+        <!-- Continue -->
+
+        <button
+          class="letter-continue-btn"
+          id="letterContinueBtn"
+          type="button"
+        >
+          <span>one more thing</span>
+          <span>♡</span>
+        </button>
+
+      </div>
+
+    </section>
+
+
+
+    <!-- =================================================
+         FIRST PUZZLE
+    ================================================== -->
+
+    <section
+      class="puzzle-screen"
+      id="puzzleScreen"
+      aria-hidden="true"
+    >
+
+      <div class="puzzle-content">
+
+        <p class="puzzle-kicker">
+          a little challenge
+        </p>
+
+        <h2>
+          Put us back together.
+        </h2>
+
+        <p class="puzzle-description">
+          There's one last little surprise waiting for you.
+          Solve the puzzle before the time runs out. ♡
+        </p>
+
+
+        <!-- Timer -->
+
+        <div class="puzzle-timer">
+
+          <span id="timerValue">
+            45
+          </span>
+
+          <small>
+            seconds
+          </small>
+
+        </div>
+
+
+        <!-- Puzzle board -->
+
+        <div
+          class="puzzle-board"
+          id="puzzleBoard"
+          aria-label="Photo puzzle"
+        ></div>
+
+
+        <!-- Status -->
+
+        <p
+          class="puzzle-status"
+          id="puzzleStatus"
+        >
+          Press Start when you're ready. ♡
+        </p>
+
+
+        <!-- Start -->
+
+        <button
+          class="puzzle-start-btn"
+          id="puzzleStartBtn"
+          type="button"
+        >
+          Start puzzle ♡
+        </button>
+
+
+        <!-- Puzzle success -->
+
+        <div
+          class="puzzle-success"
+          id="puzzleSuccess"
+        >
+
+          <div
+            class="success-glow"
+            aria-hidden="true"
+          ></div>
+
+          <p>
+            you did it
+          </p>
+
+          <h3>
+            You found us. ♡
+            Come back for more
+          </h3>
+
+          <button
+            class="playlist-btn"
+            id="playlistBtn"
+            type="button"
+          >
+            Your mixtape ♫
+          </button>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+
+    <!-- =================================================
+         SECOND GAME — ENVELOPE SEARCH
+    ================================================== -->
+
+    <section
+      class="envelope-game-screen"
+      id="envelopeGameScreen"
+      aria-hidden="true"
+    >
+
+      <div class="envelope-game-content">
+
+        <!-- Small heading -->
+
+        <p class="envelope-game-kicker">
+          one last little secret, one little intuition
+        </p>
+
+        <h2>
+          Find the one meant for you. 
+        </h2>
+
+        <p class="envelope-game-description">
+          Somewhere among these envelopes is a little message
+          written just for you. Choose carefully. ♡
+        </p>
+
+
+        <!-- =================================================
+             GAME INFORMATION
+        ================================================== -->
+
+        <div class="envelope-game-info">
+
+          <div class="game-stat">
+
+            <span
+              id="envelopeTimer"
+              class="game-stat-value"
+            >
+              40
+            </span>
+
+            <span class="game-stat-label">
+              seconds
+            </span>
+
+          </div>
+
+
+          <div class="game-divider">
+            ♡
+          </div>
+
+
+          <div class="game-stat">
+
+            <span
+              id="envelopeChances"
+              class="game-stat-value"
+            >
+              4
+            </span>
+
+            <span class="game-stat-label">
+              chances
+            </span>
+
+          </div>
+
+        </div>
+
+
+        <!-- =================================================
+             GAME STATUS
+        ================================================== -->
+
+        <p
+          class="envelope-game-status"
+          id="envelopeGameStatus"
+        >
+          Choose an envelope. Maybe it's the one. ♡
+        </p>
+
+
+        <!-- =================================================
+             ENVELOPE DESK
+        ================================================== -->
+
+        <div
+          class="envelope-desk"
+          id="envelopeDesk"
+        >
+
+          <!--
+            JavaScript creates the envelopes here.
+            We start with 10.
+          -->
+
+        </div>
+
+
+        <!-- =================================================
+             GAME START / RESTART
+        ================================================== -->
+
+        <button
+          class="envelope-start-btn"
+          id="envelopeStartBtn"
+          type="button"
+        >
+          Begin ♡
+        </button>
+
+
+        <!-- =================================================
+             GAME FAILURE
+        ================================================== -->
+
+        <div
+          class="envelope-game-failure"
+          id="envelopeGameFailure"
+        >
+
+          <div class="failure-glow"></div>
+
+          <p>
+            almost...
+          </p>
+
+          <h3>
+            That wasn't the one. ♡
+          </h3>
+
+          <span>
+            Let's try again.
+          </span>
+
+          <button
+            class="envelope-restart-btn"
+            id="envelopeRestartBtn"
+            type="button"
+          >
+            Try again ♡
+          </button>
+
+        </div>
+
+
+      </div>
+
+    </section>
+
+
+
+    <!-- =================================================
+         FINAL HEARTFELT LETTER
+    ================================================== -->
+
+    <section
+      class="final-letter-screen"
+      id="finalLetterScreen"
+      aria-hidden="true"
+    >
+
+      <div class="final-letter-shadow"></div>
+
+
+      <article class="final-letter">
+
+        <!-- Decorative details -->
+
+        <div class="final-letter-corner top-left">
+          ♡
+        </div>
+
+        <div class="final-letter-corner top-right">
+          ✦
+        </div>
+
+
+        <div class="final-letter-header">
+          FROM MY HEART, JUST FOR YOU
+        </div>
+
+
+        <h2>
+          Happy birthday, my love.
+        </h2>
+
+
+        <!-- =================================================
+             TEMPORARY LETTER TEXT
+
+             You can replace these paragraphs later with
+             your own words.
+        ================================================== -->
+
+        <div class="final-letter-body">
+
+          <p>
+            Today is all about celebrating you,
+            the wonderful person who makes ordinary days
+            feel a little brighter just by being there.
+          </p>
+
+          <p>
+            Anything I convey here, may not be enough
+            through words, but just know that I love 
+            you loads. So many thoughts, so many things,
+            just mean so much to me 'cause they remind me of you.
+          </p>
+
+          <p>
+            I hope all the candles you blow
+            make all your wishes come true.
+            I hope you find countless reasons to smile,
+            beautiful places to go, dreams to chase,
+            and people who remind you just how loved
+            you really are.
+          </p>
+
+          <p>
+            And no matter how much life changes,
+            I hope you always remember that there is
+            someone cheering for you, believing in you,
+            and wishing the very best for you.
+          </p>
+
+          <p>
+            You mean more to me than I could ever fit
+            into a few paragraphs. I may sound like a 
+            broken record, so for now, I'll just
+            say this —
+            I am really, really glad you exist.
+          </p>
+
+        </div>
+
+
+        <!-- Decorative divider -->
+
+        <div class="final-letter-divider">
+          <span></span>
+          ♡
+          <span></span>
+        </div>
+
+
+        <!-- Signature -->
+
+        <div class="final-letter-signature">
+
+          <span>
+            ~Fin,
+            With love,
+          </span>
+
+          <strong>
+            Tuheena ♡
+          </strong>
+
+        </div>
+
+
+        <!-- Small close decoration -->
+
+        <div
+          class="final-letter-bottom-decoration"
+          aria-hidden="true"
+        >
+          ✦
+        </div>
+
+      </article>
+
+    </section>
+
+
+
+    <!-- =================================================
+         MUSIC
+    ================================================== -->
+
+    <audio
+      id="backgroundMusic"
+      loop
+      preload="auto"
+    >
+
+      <source
+        src="music/birthday.mp3"
+        type="audio/mpeg"
+      >
+
+    </audio>
+
+
+    <!-- Music control -->
+
+    <div
+      class="music-control muted"
+      id="musicControl"
+    >
+
+      <div
+        class="volume-panel"
+        id="volumePanel"
+      >
+
+        <span>
+          ♪
+        </span>
+
+        <input
+          type="range"
+          id="volumeSlider"
+          min="0"
+          max="1"
+          step="0.01"
+          value="0.45"
+          aria-label="Music volume"
+        >
+
+      </div>
+
+
+      <button
+        class="music-button"
+        id="musicButton"
+        type="button"
+        aria-label="Turn music on"
+        aria-pressed="false"
+      >
+
+        <!-- Speaker ON -->
+
+        <svg
+          class="speaker-icon speaker-on"
+          viewBox="0 0 24 24"
+          aria-hidden="true"
+        >
+
+          <path
+            d="M4 9v6h4l5 4V5L8 9H4Z"
+          />
+
+          <path
+            d="M16 8.5c1.1 1.1 1.1 5.9 0 7"
+          />
+
+          <path
+            d="M18.5 6c2.4 2.4 2.4 9.6 0 12"
+          />
+
+        </svg>
+
+
+        <!-- Speaker OFF -->
+
+        <svg
+          class="speaker-icon speaker-off"
+          viewBox="0 0 24 24"
+          aria-hidden="true"
+        >
+
+          <path
+            d="M4 9v6h4l5 4V5L8 9H4Z"
+          />
+
+          <path
+            d="M17 9l4 6"
+          />
+
+          <path
+            d="M21 9l-4 6"
+          />
+
+        </svg>
+
+      </button>
+
+    </div>
+
+  </main>
+
+
+  <!-- =====================================================
+       JAVASCRIPT
+  ====================================================== -->
+
+  <script src="script.js"></script>
+
+</body>
+</html>
